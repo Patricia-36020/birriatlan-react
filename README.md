@@ -35,7 +35,7 @@ npm run dev
 ```
 
 ## Despliegue
-- **GitHub:** LINK_DEL_REPOSITORIO
+- **GitHub:** https://github.com/Patricia-36020/birriatlan-react
 - **Vercel:** LINK_DE_VERCEL
 
 > Proyecto académico — sitio web demostrativo. El formulario no envía los pedidos al restaurante.
